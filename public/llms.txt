@@ -1,6 +1,6 @@
 # Neel Thomas Thelly
 
-> Neel Thomas Thelly is a cloud and DevOps engineer based in Mesa, Arizona. His portfolio highlights open-source tools and infrastructure projects in Kubernetes, CI/CD, observability, infrastructure as code and AI tooling.
+> Neel Thomas Thelly is an SRE and AI platform engineer based in Mesa, Arizona, with 10+ years on production infrastructure. His portfolio highlights open-source tools and infrastructure projects in Kubernetes, CI/CD, observability, infrastructure as code and AI tooling.
 
 About ten years in DevOps and SRE roles at companies including Life360, Careem, Zolve and Ola. Most recent work is on cloud platforms, Kubernetes, CI/CD and observability, plus AI tooling that runs on top of them.
 

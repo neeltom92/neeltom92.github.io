@@ -35,30 +35,26 @@ const infra = [
   { title: "ServiceMonitor for K8s Apps", desc: "Prometheus ServiceMonitor for Kubernetes applications.", href: "https://github.com/neeltom92/service-monitor-prometheus" },
 ];
 
-const skills = ["Kubernetes", "Terraform", "AWS", "Azure", "GitHub Actions", "Observability", "MCP", "LLM agents"];
 ---
 
 <Base
-  title="Neel Thomas Thelly · Cloud & DevOps Engineer"
-  description="Neel Thomas Thelly is a cloud and DevOps engineer in Mesa, Arizona. Projects in observability, AI tooling, Kubernetes and infrastructure as code."
+  title="Neel Thomas Thelly · SRE & AI Platform Engineer"
+  description="Neel Thomas Thelly is an SRE and AI platform engineer in Mesa, Arizona, with 10+ years on production infrastructure. Projects in observability, AI tooling, Kubernetes and infrastructure as code."
   isHome={true}
 >
 
   <!-- ===================== HERO ===================== -->
   <section class="hero">
     <div class="wrap">
-      <p class="eyebrow">Cloud &amp; DevOps engineer at Erley · Mesa, Arizona</p>
-      <h1 class="hero__title">Hi, I'm Neel. I build <em>cloud, DevOps and AI tooling.</em></h1>
+      <p class="eyebrow">Neel Thomas Thelly · Mesa, Arizona</p>
+      <h1 class="hero__title">SRE &amp; AI platform engineer.</h1>
       <p class="hero__sub">
-        Kubernetes, CI/CD, observability and AI systems. Here's what I've built,
-        most of it open source.
+        I've spent 10+ years working on production infrastructure at startups
+        and larger tech companies.
       </p>
       <div class="btn-row">
         <a class="btn btn--primary" href="#work">View projects</a>
-        <a class="btn" href="mailto:neeltom92@gmail.com">Get in touch</a>
-      </div>
-      <div class="stack hero__skills">
-        {skills.map((s) => <span class="chip">{s}</span>)}
+        <a class="btn" href="/contact/">Get in touch</a>
       </div>
     </div>
   </section>
@@ -66,30 +62,29 @@ const skills = ["Kubernetes", "Terraform", "AWS", "Azure", "GitHub Actions", "Ob
   <!-- ===================== WORK ===================== -->
   <section class="sec" id="work">
     <div class="wrap">
-      <p class="eyebrow">Selected work</p>
-      <h2 class="sec__title">Projects</h2>
-      <p class="sec__intro">Open-source tools for observability and AI operations. Each card links to its repo.</p>
-      <div class="proj-grid">
+      <div class="sec__head">
+        <h2 class="sec__title">Selected work</h2>
+        <a href="/projects/">All projects →</a>
+      </div>
+      <div class="proj-grid proj-grid--3">
         {projects.map((p, i) => (
-          <article class={`proj reveal${i === 0 ? " proj--lead" : ""}`} data-d={String((i % 3) + 1)}>
-            <span class="proj__tag"><span class="led"></span> {p.tag}</span>
+          <article class="proj reveal" data-d={String(i + 1)}>
+            <span class="proj__tag">{p.tag}</span>
             <h3 class="proj__title">{p.title}</h3>
             <p class="proj__desc">{p.desc}</p>
-            <div class="stack">{p.stack.map((t) => <span class="chip">{t}</span>)}</div>
-            <a class="proj__link" href={p.href} target="_blank" rel="noopener" aria-label={`${p.title} on GitHub`}>↗</a>
+            <p class="proj__stack">{p.stack.join(" · ")}</p>
+            <a class="proj__more" href={p.href} target="_blank" rel="noopener">View on GitHub ↗</a>
           </article>
         ))}
       </div>
-      <p class="sec__intro"><a href="/projects/">Full project list →</a></p>
     </div>
   </section>
 
   <!-- ===================== INFRA & WRITING ===================== -->
-  <section class="sec sec--white" id="tools">
+  <section class="sec" id="tools">
     <div class="wrap split">
       <div class="split__aside">
-        <p class="eyebrow">Infrastructure &amp; writing</p>
-        <h2 class="sec__title">Smaller projects</h2>
+        <h2 class="sec__title">Smaller projects &amp; writing</h2>
         <p class="sec__intro">Tools and write-ups on Kubernetes, GitOps and cloud security.</p>
       </div>
       <ul class="side">
@@ -102,19 +97,16 @@ const skills = ["Kubernetes", "Terraform", "AWS", "Azure", "GitHub Actions", "Ob
 
   <!-- ===================== ABOUT ===================== -->
   <section class="sec" id="about">
-    <div class="wrap split">
-      <div class="split__aside">
-        <p class="eyebrow">About</p>
-        <h2 class="sec__title">Background</h2>
-      </div>
-      <div>
+    <div class="wrap">
+      <div class="card card--center reveal">
+        <h2>About</h2>
         <p class="sec__intro">
-          About ten years in DevOps and SRE, at startups and larger tech companies
-          including Life360, Careem and Ola. Most of my recent work is on cloud
-          platforms, Kubernetes, CI/CD and observability, plus AI tooling that runs on top of them.
+          I've spent 10+ years working on production infrastructure at startups and
+          larger tech companies. The journey started at Bobcares 🇮🇳, and has since
+          taken me travelling around, working in the UAE 🇦🇪, France 🇫🇷 and the US 🇺🇸.
         </p>
         <p class="sec__intro">
-          Full history is on my <a href="/resume/">résumé</a>, and more about me is on the <a href="/about/">about page</a>.
+          Full history is on my <a href="/resume/">résumé</a>, and more is on the <a href="/about/">about page</a>.
         </p>
       </div>
     </div>
@@ -122,13 +114,15 @@ const skills = ["Kubernetes", "Terraform", "AWS", "Azure", "GitHub Actions", "Ob
 
   <!-- ===================== CONTACT ===================== -->
   <section class="cta-band" id="contact">
-    <div class="wrap cta-band__in">
-      <h2>Let's talk about <em>cloud and AI.</em></h2>
-      <div>
-        <p>Happy to talk about DevOps, Kubernetes, observability or AI infrastructure.</p>
-        <div class="btn-row">
-          <a class="btn btn--primary" href="mailto:neeltom92@gmail.com">Email me</a>
-          <a class="btn" href="https://github.com/neeltom92" target="_blank" rel="noopener">GitHub ↗</a>
+    <div class="wrap">
+      <div class="cta-band__in">
+        <h2>Let's talk about <em>reliability and AI.</em></h2>
+        <div>
+          <p>Happy to talk about SRE, Kubernetes, observability or AI infrastructure.</p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="mailto:neeltom92@gmail.com">Email me</a>
+            <a class="btn" href="https://github.com/neeltom92" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
         </div>
       </div>
     </div>

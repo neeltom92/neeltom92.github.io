@@ -3,7 +3,7 @@ import Base from "../layouts/Base.astro";
 
 const resumeVersion = (import.meta.env.PUBLIC_GIT_SHA || "dev").slice(0, 7);
 const resume = `/resume.pdf?v=${resumeVersion}`;
-const description = "Résumé of Neel Thomas Thelly — Senior DevOps / SRE / AIOps Engineer.";
+const description = "Résumé of Neel Thomas Thelly — SRE & AI Platform Engineer.";
 
 const gallery = [
   { src: "/images/gallery/astronaut.jpg", alt: "Astronaut suit cutout at the space center", caption: "Suiting up · Space Center" },
@@ -15,7 +15,6 @@ const gallery = [
 <Base title="Résumé · Neel Thomas Thelly" description={description}>
   <section class="resume">
     <div class="wrap">
-      <p class="eyebrow">Document · curriculum vitae</p>
       <h1 class="sec__title" style="margin-bottom:1.6rem">Résumé</h1>
 
       <div class="resume__grid">
@@ -28,7 +27,6 @@ const gallery = [
         </div>
 
         <aside aria-label="photo gallery">
-          <p class="eyebrow">Off-duty · field notes</p>
           <h2 class="sec__title" style="font-size:clamp(1.5rem,3.5vw,2.1rem); margin-bottom:0.5rem">Beyond the terminal</h2>
           <p style="color:var(--ink-2); font-size:0.96rem; margin:0">
             When I'm not keeping systems up: chasing rockets and exploring the American Southwest.
