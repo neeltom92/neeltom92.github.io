@@ -2,9 +2,9 @@
    Neel Thomas Thelly — codeworks.cloud  ·  v4 "Glass"
    ---------------------------------------------------------------------------
    Portfolio site for Neel Thomas Thelly (Mesa, AZ).
-   Dark first: a blue-black canvas lit by one soft steel-blue light, with
+   Dark only: a blue-black canvas lit by one soft steel-blue light, with
    translucent glass used only on the layers that float (nav, project cards,
-   panels). Light theme keeps the same structure as frosted white glass.
+   panels).
    Times New Roman for headings, Geist for reading, Geist Mono for small data.
    Every glass surface keeps WCAG AA text contrast on its own and falls back
    to a solid surface when blur is unsupported or reduced transparency is set.
@@ -52,40 +52,6 @@
   --shadow: var(--glass-shadow);
   --blur: blur(20px) saturate(160%);
   color-scheme: dark;
-}
-
-:root[data-theme="light"] {
-  --bg:        #edf0f3;
-  --bg-elev:   #f8f9fb;
-  --bg-elev-2: #ffffff;
-  --bg-sunk:   #e3e7ec;
-
-  --ink:       #0d1117;
-  --ink-2:     #47515e;   /* 7:1 on canvas */
-  --muted:     #57616e;
-  --faint:     #8a94a1;
-
-  --line:      rgba(13, 17, 23, 0.1);
-  --line-2:    rgba(13, 17, 23, 0.16);
-
-  --accent:      #2f5bea;
-  --accent-ink:  #2449c8;
-  --accent-deep: #2f5bea;
-  --accent-dim:  rgba(47, 91, 234, 0.25);
-
-  --glass:        rgba(255, 255, 255, 0.55);
-  --glass-strong: rgba(255, 255, 255, 0.75);
-  --glass-edge:   rgba(255, 255, 255, 0.75);
-  --glass-hi:     rgba(255, 255, 255, 0.9);
-  --glass-shadow: 0 24px 48px -28px rgba(30, 45, 80, 0.35);
-  --glow-1: #c8d7f6;
-  --glow-2: #d4e7dc;
-  --glow-3: #e6dcef;
-
-  --btn-bg: #0d1117;
-  --btn-fg: #ffffff;
-  --seg-active: #ffffff;
-  color-scheme: light;
 }
 
 /* --- reset ----------------------------------------------------------------- */
@@ -151,17 +117,6 @@ a { color: var(--accent-ink); text-decoration: none; }
 .nav__link { padding: 0.45rem 0.95rem; border-radius: 999px; font-size: 0.94rem; color: var(--ink-2); white-space: nowrap; transition: color 0.16s ease, background 0.16s ease; }
 .nav__link:hover { color: var(--ink); }
 .nav__link[aria-current="page"] { background: var(--seg-active); color: var(--ink); box-shadow: inset 0 1px 0 var(--glass-hi); }
-
-.theme-toggle {
-  width: 36px; height: 36px; flex: none; display: inline-grid; place-items: center;
-  padding: 0; border: 0; border-radius: 50%; background: transparent; color: var(--ink-2); cursor: pointer;
-  transition: color 0.16s ease, background 0.16s ease;
-}
-.theme-toggle:hover { color: var(--ink); background: var(--seg-active); }
-.theme-toggle svg { width: 17px; height: 17px; }
-.theme-toggle__moon { display: none; }
-:root[data-theme="light"] .theme-toggle__sun { display: none; }
-:root[data-theme="light"] .theme-toggle__moon { display: block; }
 
 /* phones: brand + toggle on top, links scroll in a row below, still one pill */
 @media (max-width: 760px) {

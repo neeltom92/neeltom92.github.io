@@ -66,7 +66,7 @@ const isCurrent = (url: string) => (url === "/#work" ? path === "/" : path.start
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -111,18 +111,7 @@ const isCurrent = (url: string) => (url === "/#work" ? path === "/" : path.start
       <script type="application/ld+json" set:html={JSON.stringify([...(isHome ? [personSchema] : []), ...schema])} />
     )}
 
-    <script is:inline>
-      // Theme before first paint: saved choice > system preference > dark.
-      (function () {
-        var d = document.documentElement, t = null;
-        d.classList.add("js");
-        try { t = localStorage.getItem("theme"); } catch (e) {}
-        if (t !== "light" && t !== "dark") {
-          t = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
-        }
-        d.dataset.theme = t;
-      })();
-    </script>
+    <script is:inline>document.documentElement.classList.add("js");</script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -136,10 +125,6 @@ const isCurrent = (url: string) => (url === "/#work" ? path === "/" : path.start
             </a>
           ))}
         </nav>
-        <button class="theme-toggle" type="button" aria-label="Switch theme" title="Switch theme">
-          <svg class="theme-toggle__sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2" /><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6" /></svg>
-          <svg class="theme-toggle__moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z" /></svg>
-        </button>
       </div>
     </header>
 
@@ -177,30 +162,6 @@ const isCurrent = (url: string) => (url === "/#work" ? path === "/" : path.start
     </footer>
 
     <script>
-      // day / night toggle — a click saves the choice; until then the site
-      // follows the system setting live.
-      const root = document.documentElement;
-      const toggle = document.querySelector<HTMLButtonElement>(".theme-toggle");
-      const themeMeta = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]');
-      const systemLight = window.matchMedia("(prefers-color-scheme: light)");
-      const applyTheme = (theme: string) => {
-        root.dataset.theme = theme;
-        const next = theme === "dark" ? "light" : "dark";
-        toggle?.setAttribute("aria-label", `Switch to ${next} theme`);
-        toggle?.setAttribute("title", `Switch to ${next} theme`);
-        themeMeta?.setAttribute("content", theme === "dark" ? "#090c10" : "#edf0f3");
-      };
-      const saved = () => { try { return localStorage.getItem("theme"); } catch { return null; } };
-      applyTheme(root.dataset.theme === "light" ? "light" : "dark");
-      toggle?.addEventListener("click", () => {
-        const theme = root.dataset.theme === "dark" ? "light" : "dark";
-        try { localStorage.setItem("theme", theme); } catch {}
-        applyTheme(theme);
-      });
-      systemLight.addEventListener("change", (e) => {
-        if (!saved()) applyTheme(e.matches ? "light" : "dark");
-      });
-
       // scroll reveal
       const els = document.querySelectorAll<HTMLElement>(".reveal");
       const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
