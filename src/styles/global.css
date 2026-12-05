@@ -1,7 +1,7 @@
 /* ===========================================================================
-   Codeworks — codeworks.cloud  ·  v3 "Valley Grid"
+   Neel Thomas Thelly — codeworks.cloud  ·  v3 "Valley Grid"
    ---------------------------------------------------------------------------
-   Independent consulting site for Neel Thomas Thelly (Mesa, AZ).
+   Portfolio site for Neel Thomas Thelly (Mesa, AZ).
    Light, calm and trustworthy: pale mineral canvas, monsoon-navy ink, a
    verdigris (oxidised copper) accent, and a copper star borrowed from the
    Arizona flag as the one warm mark. Overpass (US highway-sign lineage) for
@@ -131,6 +131,8 @@ a { color: var(--accent-ink); text-decoration: none; }
   background: var(--cta-bg); border-radius: 999px; padding: 0.55rem 1.05rem; transition: background 0.16s ease;
 }
 .nav__cta:hover { background: var(--accent-hover); color: var(--on-accent); }
+.nav__cta, .nav__brand { white-space: nowrap; }
+@media (max-width: 520px) { .nav__last { display: none; } }
 
 /* day / night toggle — top-left of the nav. The sun (shown at night)
    glows through a desert-sunset cycle and slowly turns; the moon (shown by
@@ -414,6 +416,8 @@ a { color: var(--accent-ink); text-decoration: none; }
 .proj__desc { color: var(--ink-2); font-size: 1rem; line-height: 1.55; }
 .proj__link { position: absolute; top: 1.3rem; right: 1.4rem; font-family: var(--display); color: var(--faint); transition: color 0.16s ease; }
 .proj:hover .proj__link { color: var(--accent-ink); }
+.proj--lead { grid-column: 1 / -1; }
+.hero__skills { margin-top: 2rem; }
 
 /* --- RÉSUMÉ + GALLERY ------------------------------------------------------ */
 .resume { padding: clamp(2.5rem, 6vw, 4rem) 0; }

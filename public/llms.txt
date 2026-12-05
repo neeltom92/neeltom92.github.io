@@ -1,32 +1,30 @@
-# Codeworks
+# Neel Thomas Thelly
 
-> Codeworks is the independent consulting practice of Neel Thomas Thelly, an AI, cloud and DevOps consultant based in Mesa, Arizona. He works with teams across the Phoenix metro (Phoenix, Scottsdale, Tempe, Chandler, Gilbert, Mesa) and remotely across the US. Projects are fixed-price with a written scope; clients work directly with Neel.
+> Neel Thomas Thelly is a cloud and DevOps engineer based in Mesa, Arizona. His portfolio highlights open-source tools and infrastructure projects in Kubernetes, CI/CD, observability, infrastructure as code and AI tooling.
 
-Before starting Codeworks, Neel spent about ten years in DevOps and SRE roles at companies including Life360, Careem, Zolve and Ola, and he maintains a few open-source tools for operations teams (SRE Copilot, Eagle-Eye, Claude Code Observability).
+About ten years in DevOps and SRE roles at companies including Life360, Careem, Zolve and Ola. Most recent work is on cloud platforms, Kubernetes, CI/CD and observability, plus AI tooling that runs on top of them.
 
-## Services
+## Projects
 
-- [Infrastructure & AI Readiness Review](https://codeworks.cloud/#services): review of cloud, deployments, monitoring, security and costs, with a written report and prioritized fixes.
-- [AWS & Azure Cloud Consulting](https://codeworks.cloud/#services): cloud architecture, migrations and cost reduction.
-- [DevOps & CI/CD](https://codeworks.cloud/#services): automated build, test and deploy pipelines; infrastructure as code with Terraform.
-- [Kubernetes & Platform Engineering](https://codeworks.cloud/#services): EKS setup, upgrades, autoscaling and security policies.
-- [Monitoring & Reliability](https://codeworks.cloud/#services): dashboards, alerting, on-call setup and incident reviews.
-- [AI Implementation](https://codeworks.cloud/#services): taking chatbot, agent and LLM pilots to production with private deployment, access control, cost tracking and quality checks.
-- [Part-time DevOps Support](https://codeworks.cloud/#services): ongoing help a few days a month on a monthly arrangement.
-
-Not offered: help desk / office IT, website hosting, strategy-only AI engagements.
+- [SRE Copilot](https://github.com/neeltom92/sre-copilot): AI observability assistant for root-cause analysis. Pulls signals from Datadog APM, Kubernetes and PagerDuty, built with Claude Sonnet and LangGraph. Open-sourced as an MCP server.
+- [Eagle-Eye](https://github.com/neeltom92/eagle-eye-mcp): a single view of metrics, logs, alerts and debugging context for on-call engineers. Open-sourced as an MCP server.
+- [Claude Code Observability](https://github.com/neeltom92/claude-code-observability): self-hosted Grafana and OpenTelemetry stack for Claude Code cost, token usage, and per-skill and per-tool tracing.
+- [Ginger](https://medium.com/@neeltom92/ginger-a-proxy-middleware-and-global-rate-limiter-in-go-and-gin-8f056a230f97): proxy middleware and global rate limiter in Go and Gin.
+- [Istio ALB](https://medium.com/@neeltom92/istio-service-mesh-with-alb-in-eks-3c751ba5ff6): Istio service mesh with ALB in EKS.
+- [Terragrunt and Atlantis](https://medium.com/@neeltom92/terraform-terragrunt-and-atlantis-66320333ead4): Terraform, Terragrunt and Atlantis GitOps workflow.
+- [Azure NSG Scanner](https://github.com/neeltom92/azure_nsg_scanner_golang): Azure Network Security Group scanner written in Go.
+- [ServiceMonitor for K8s Apps](https://github.com/neeltom92/service-monitor-prometheus): Prometheus ServiceMonitor for Kubernetes applications.
 
 ## Pages
 
-- [Home](https://codeworks.cloud/): services, process, track record, FAQ
-- [About](https://codeworks.cloud/about/): background and companies scaled
-- [Projects](https://codeworks.cloud/projects/): open-source MCP servers and infrastructure projects
-- [Résumé](https://codeworks.cloud/resume/): full CV (PDF)
-- [Contact](https://codeworks.cloud/contact/): book an intro call or email
+- [Home](https://codeworks.cloud/): featured projects and background
+- [About](https://codeworks.cloud/about/): background and companies worked with
+- [Projects](https://codeworks.cloud/projects/): full project list
+- [Résumé](https://codeworks.cloud/resume/): full CV
+- [Contact](https://codeworks.cloud/contact/): email and social links
 
 ## Contact
 
-- Book a call: https://calendly.com/neeltom92/new-meeting
 - Email: neeltom92@gmail.com
 - LinkedIn: https://www.linkedin.com/in/neel-thomas-thelly-646a27131/
 - GitHub: https://github.com/neeltom92

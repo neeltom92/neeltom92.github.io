@@ -1,39 +1,33 @@
 ---
 import Base from "../layouts/Base.astro";
 
-const resumeView = "/resume/";
-const booking = "https://calendly.com/neeltom92/new-meeting";
 const description =
-  "Get in touch with Neel Thomas Thelly (Codeworks), an independent AI, cloud and DevOps consultant in Mesa, AZ. The first call is free.";
+  "Get in touch with Neel Thomas Thelly, cloud and DevOps engineer in Mesa, Arizona.";
 
 const channels = [
-  { k: "Book a call", v: "free first call", href: booking, ext: true },
   { k: "Email", v: "neeltom92@gmail.com", href: "mailto:neeltom92@gmail.com", ext: false },
   { k: "LinkedIn", v: "in/neel-thomas-thelly", href: "https://www.linkedin.com/in/neel-thomas-thelly-646a27131/", ext: true },
   { k: "GitHub", v: "@neeltom92", href: "https://github.com/neeltom92", ext: true },
   { k: "Medium", v: "@neeltom92", href: "https://medium.com/@neeltom92", ext: true },
   { k: "X / Twitter", v: "@NEELTHOMAS11", href: "https://twitter.com/NEELTHOMAS11", ext: true },
-  { k: "Résumé", v: "view online", href: resumeView, ext: false },
+  { k: "Résumé", v: "view online", href: "/resume/", ext: false },
 ];
 ---
 
-<Base title="Contact · Codeworks" description={description}>
+<Base title="Contact · Neel Thomas Thelly" description={description}>
   <section class="contact">
     <div class="wrap">
       <div class="contact__grid">
         <div>
           <p class="eyebrow">Contact · channels</p>
-          <h1 class="contact__title">Let's talk about<br>your project</h1>
+          <h1 class="contact__title">Get in<br>touch</h1>
           <p class="sec__intro">
-            Book a free call or send me an email. Tell me a bit about what you're working
-            on, and I'll let you know honestly whether I can help. I'm based in Mesa and
-            can meet on-site anywhere in the Phoenix metro.
+            Happy to talk about DevOps, Kubernetes, observability or AI infrastructure.
+            Email is the quickest way to reach me. I'm based in Mesa, Arizona.
           </p>
-          <p class="contact__live"><span class="nav__dot" aria-hidden="true"></span> taking new projects · usually replies within a day · Mesa, AZ</p>
 
           <div class="btn-row" style="margin-top:2rem">
-            <a class="btn btn--primary" href={booking} target="_blank" rel="noopener">Book a free call ↗</a>
-            <a class="btn" href="mailto:neeltom92@gmail.com">Email</a>
+            <a class="btn btn--primary" href="mailto:neeltom92@gmail.com">Email</a>
             <a class="btn" href="https://www.linkedin.com/in/neel-thomas-thelly-646a27131/" target="_blank" rel="noopener">LinkedIn ↗</a>
           </div>
         </div>

@@ -1,13 +1,11 @@
 ---
 import "../styles/global.css";
 
-const SITE_TITLE = "Codeworks";
+const SITE_TITLE = "Neel Thomas Thelly";
 const DEFAULT_DESC =
-  "Neel Thomas Thelly is an independent AI, cloud and DevOps consultant in Mesa, Arizona. Through his practice, Codeworks, he works with teams across Phoenix, Scottsdale, Tempe, Chandler and Gilbert on AWS, Azure, CI/CD, Kubernetes, monitoring and AI projects.";
+  "Neel Thomas Thelly is a cloud and DevOps engineer in Mesa, Arizona. Projects in Kubernetes, infrastructure as code, observability and AI tooling.";
 const KEYWORDS =
-  "DevOps consulting Phoenix, AI consultant Phoenix, cloud consulting Phoenix, AWS consultant Arizona, Azure consultant Phoenix, Kubernetes consultant Phoenix, AI infrastructure consulting Arizona, SRE consulting, AIOps, MLOps, LLMOps, platform engineering, Kubernetes consulting, AWS consulting, observability, MCP, LLM agents, Scottsdale, Tempe, Chandler, Gilbert, Mesa, Neel Thomas Thelly, Codeworks";
-const BOOKING = "https://calendly.com/neeltom92/new-meeting";
-const CITIES = ["Phoenix", "Scottsdale", "Tempe", "Chandler", "Gilbert", "Mesa"];
+  "Neel Thomas Thelly, cloud engineer, DevOps engineer, SRE, Kubernetes, Terraform, AWS, Azure, GitHub Actions, observability, MCP, LLM agents, platform engineering, Mesa, Arizona";
 
 interface Props {
   title?: string;
@@ -18,46 +16,18 @@ interface Props {
 }
 
 const { title, description = DEFAULT_DESC, isHome = false, schema = [], noindex = false } = Astro.props;
-const pageTitle = title ?? `AI, Cloud & DevOps Consultant in Phoenix, AZ | ${SITE_TITLE}`;
+const pageTitle = title ?? `Cloud & DevOps Engineer | ${SITE_TITLE}`;
 
 const ogImage = new URL("/images/og.png", Astro.site).href;
 const photo = new URL("/images/N90.jpg", Astro.site).href;
 const siteUrl = Astro.site?.href ?? "https://codeworks.cloud/";
 
 const navItems = [
-  { name: "Services", url: "/#services" },
+  { name: "Work", url: "/#work" },
   { name: "About", url: "/about/" },
-  { name: "Projects", url: "/projects/" },
   { name: "Résumé", url: "/resume/" },
   { name: "Contact", url: "/contact/" },
 ];
-
-const businessSchema = {
-  "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "@id": `${siteUrl}#business`,
-  name: SITE_TITLE,
-  alternateName: "Codeworks Cloud",
-  url: siteUrl,
-  image: ogImage,
-  logo: new URL("/images/apple-touch-icon.png", Astro.site).href,
-  description: DEFAULT_DESC,
-  email: "mailto:neeltom92@gmail.com",
-  address: {
-    "@type": "PostalAddress",
-    addressLocality: "Mesa",
-    addressRegion: "AZ",
-    addressCountry: "US",
-  },
-  areaServed: CITIES.map((name) => ({ "@type": "City", name: `${name}, AZ` })),
-  founder: { "@id": `${siteUrl}#person` },
-  knowsAbout: [
-    "AI infrastructure", "LLMOps", "AIOps", "Site Reliability Engineering",
-    "Platform Engineering", "Kubernetes", "Observability", "Model Context Protocol",
-    "Cloud cost optimization", "AWS", "Azure",
-  ],
-  sameAs: ["https://github.com/neeltom92", "https://www.linkedin.com/in/neel-thomas-thelly-646a27131/"],
-};
 
 const personSchema = {
   "@context": "https://schema.org",
@@ -66,8 +36,7 @@ const personSchema = {
   name: "Neel Thomas Thelly",
   url: siteUrl,
   image: photo,
-  jobTitle: "Independent AI, Cloud & DevOps Consultant",
-  worksFor: { "@id": `${siteUrl}#business` },
+  jobTitle: "Cloud & DevOps Engineer",
   email: "mailto:neeltom92@gmail.com",
   address: {
     "@type": "PostalAddress",
@@ -127,7 +96,7 @@ const STAR = Array.from({ length: 10 }, (_, i) => {
     <meta property="og:image" content={ogImage} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Codeworks: independent AI, cloud and DevOps consulting by Neel Thomas Thelly in Phoenix, Arizona" />
+    <meta property="og:image:alt" content="Neel Thomas Thelly, cloud and DevOps engineer. Projects in observability, Kubernetes, infrastructure as code and AI tooling." />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:creator" content="@NEELTHOMAS11" />
     <meta name="twitter:title" content={pageTitle} />
@@ -142,7 +111,7 @@ const STAR = Array.from({ length: 10 }, (_, i) => {
     />
 
     {(isHome || schema.length > 0) && (
-      <script type="application/ld+json" set:html={JSON.stringify([...(isHome ? [businessSchema, personSchema] : []), ...schema])} />
+      <script type="application/ld+json" set:html={JSON.stringify([...(isHome ? [personSchema] : []), ...schema])} />
     )}
 
     <script is:inline>
@@ -166,7 +135,7 @@ const STAR = Array.from({ length: 10 }, (_, i) => {
           <span class="theme-toggle__moon" aria-hidden="true">🌙</span>
         </button>
         <a class="nav__brand" href="/">
-          <svg class="nav__star" viewBox="0 0 20 20" aria-hidden="true"><polygon points={STAR} /></svg>Codeworks
+          <svg class="nav__star" viewBox="0 0 20 20" aria-hidden="true"><polygon points={STAR} /></svg><span>Neel Thomas<span class="nav__last"> Thelly</span></span>
         </a>
         <nav class="nav__links" aria-label="primary">
           {navItems.map((item) => (
@@ -175,7 +144,7 @@ const STAR = Array.from({ length: 10 }, (_, i) => {
             </a>
           ))}
         </nav>
-        <a class="nav__cta" href={BOOKING} target="_blank" rel="noopener">Book a free call</a>
+        <a class="nav__cta" href="mailto:neeltom92@gmail.com">Email me</a>
       </div>
     </header>
 
@@ -187,8 +156,8 @@ const STAR = Array.from({ length: 10 }, (_, i) => {
       <div class="foot__in">
         <div class="foot__top">
         <div class="foot__brand">
-          <span class="foot__big"><svg class="nav__star" viewBox="0 0 20 20" aria-hidden="true"><polygon points={STAR} /></svg>Codeworks</span>
-          <span class="foot__tag">Independent AI, cloud and DevOps consulting by Neel Thomas Thelly, based in Mesa, Arizona.</span>
+          <span class="foot__big"><svg class="nav__star" viewBox="0 0 20 20" aria-hidden="true"><polygon points={STAR} /></svg>Neel Thomas Thelly</span>
+          <span class="foot__tag">Cloud & DevOps engineer in Mesa, Arizona. Kubernetes, infrastructure as code, observability and AI tooling.</span>
         </div>
         <div class="foot__grid">
           <div class="foot__col">
@@ -200,15 +169,13 @@ const STAR = Array.from({ length: 10 }, (_, i) => {
           </div>
           <div class="foot__col">
             <span class="foot__k">direct</span>
-            <a href={BOOKING} target="_blank" rel="noopener">Book a call ↗</a>
             <a href="mailto:neeltom92@gmail.com">neeltom92@gmail.com</a>
-            <span class="foot__loc">Based in Mesa, serving the Phoenix metro</span>
-            <span class="foot__loc"><span class="foot__live"></span> taking new projects</span>
+            <span class="foot__loc">Mesa, Arizona</span>
           </div>
         </div>
         </div>
         <div class="foot__base">
-          <span>© {year} Codeworks · Neel Thomas Thelly</span>
+          <span>© {year} Neel Thomas Thelly</span>
           <span>Mesa, Arizona</span>
         </div>
       </div>

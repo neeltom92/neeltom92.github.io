@@ -2,7 +2,7 @@
 import Base from "../layouts/Base.astro";
 
 const description =
-  "Neel Thomas Thelly is the founder of Codeworks, an AI, cloud and DevOps consulting company in Mesa, Arizona. 10+ years of DevOps and SRE work at Life360, Careem, Ola and Zolve.";
+  "Neel Thomas Thelly is a cloud and DevOps engineer in Mesa, Arizona. 10+ years of DevOps and SRE work at Life360, Careem, Ola and Zolve.";
 
 // Companies I helped scale.
 const scaled = [
@@ -31,13 +31,13 @@ const session = [
   { cmd: "uptime",
     out: "10+ years in production" },
   { cmd: "cat ./now",
-    out: 'independent consultant at <b>codeworks</b> · Phoenix, AZ' },
+    out: 'cloud &amp; DevOps engineer at <b>Erley</b> · Mesa, AZ' },
   { cmd: "stack --top",
     out: "kubernetes · observability · AI infra (MCP · LLM agents)" },
 ];
 ---
 
-<Base title="About Neel Thomas Thelly · Codeworks" description={description}>
+<Base title="About Neel Thomas Thelly" description={description}>
   <section class="about">
     <div class="wrap">
       <p class="eyebrow reveal">Profile · whoami</p>
@@ -54,20 +54,19 @@ const session = [
           {session.map((l) => (
             <Fragment>
               <p class="term__line">
-                <span class="term__prompt">neel@codeworks</span><span class="term__sep">:</span><span class="term__path">~</span><span class="term__sep">$</span> <span class="term__cmd">{l.cmd}</span>
+                <span class="term__prompt">neel@portfolio</span><span class="term__sep">:</span><span class="term__path">~</span><span class="term__sep">$</span> <span class="term__cmd">{l.cmd}</span>
               </p>
               <p class="term__out" set:html={`→ ${l.out}`}></p>
             </Fragment>
           ))}
-          <p class="term__line"><span class="term__prompt">neel@codeworks</span><span class="term__sep">:</span><span class="term__path">~</span><span class="term__sep">$</span> <span class="term__caret" aria-hidden="true"></span></p>
+          <p class="term__line"><span class="term__prompt">neel@portfolio</span><span class="term__sep">:</span><span class="term__path">~</span><span class="term__sep">$</span> <span class="term__caret" aria-hidden="true"></span></p>
         </div>
       </div>
 
       <p class="about__lead reveal" data-d="3">
         I've spent about ten years working on production infrastructure at startups
-        and larger tech companies. <a href="/#services">Codeworks</a> is my
-        independent consulting practice, where I help Arizona teams with DevOps,
-        cloud and AI work.
+        and larger tech companies. My focus is cloud platforms, Kubernetes, CI/CD,
+        observability, and the AI tooling that runs on top of them.
         The journey started at
         <a href="https://bobcares.com/" target="_blank" rel="noopener">Bobcares</a> 🇮🇳,
         and has since taken me travelling around, working in the UAE 🇦🇪,
@@ -135,8 +134,7 @@ const session = [
       <div class="btn-row reveal" data-d="2">
         <a class="btn btn--primary" href="/projects/">View projects</a>
         <a class="btn" href="/resume/">Résumé</a>
-        <a class="btn" href="/#services">Services</a>
-        <a class="btn" href="https://calendly.com/neeltom92/new-meeting" target="_blank" rel="noopener">Book a call ↗</a>
+        <a class="btn" href="/contact/">Contact</a>
       </div>
     </div>
   </section>
